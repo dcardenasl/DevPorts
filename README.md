@@ -14,6 +14,10 @@
 G1/G2 antes de cerrar la entrega. DevPorts sigue siendo un nombre de trabajo;
 la licencia y la publicación aún no están decididas.
 
+## Latest
+
+Aún no hay versión publicada. La v0.1 está en pruebas de uso real; faltan las puertas G1 y G2.
+
 ## Qué hace
 
 Trabajar con varios repositorios, terminales y agentes termina dejando servidores

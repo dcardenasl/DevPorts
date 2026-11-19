@@ -1,16 +1,39 @@
 # DevPorts: Snapshot
-> Actualizado: 2026-11-04 · Detalle completo: [ASSET.md](ASSET.md)
+> Actualizado: 2026-11-19 · Estructura del contrato del kit (K2-D17); los hechos son los de la última sesión de trabajo, 2026-11-04 · Detalle completo: [ASSET.md](ASSET.md)
 
-## ⚡ Retomar en 30 segundos
+## Dónde quedé
 
-| Campo | Valor |
-|---|---|
-| **Etapa** | 🚧 v0.1 en pruebas: núcleo + CLI + app de barra construidos |
-| **Última sesión** | 2026-11-04 |
-| **¿Dónde quedé?** | Núcleo, CLI y app de barra construidos y verificados contra la máquina real (procesos, Docker Desktop, launchd). Las pruebas de PRUEBAS.md existen todas y una guarda las exige. Instalada en `~/Applications/DevPorts.app`. UXR-1 a UXR-6 y UXR-7.1 completos; quedan las correcciones UXR restantes y las puertas humanas: G1 (3 días de uso real, E1–E7, revisión del portafolio) y G2 (5 días de uso diario), más reiniciar el Mac una vez (M-15). |
-| **Próximo paso** | Tema claro/oscuro e idioma es/en implementados ([plan](docs/plan/tema-e-idioma.md), tareas UXR-9.0 a 9.6 en TASKS.md; UXR-9.0 a 9.8 hechas y M-16 aprobada; UXR-10 (rediseño visual, ADR-042) implementado, falta M-17 nativo (a David); UXR-11 (pulido del panel) hecho y comprobado en la app instalada). UXR-7.2 cerrado ([informe](docs/audits/2026-10-18-uxr-7-2.md)). Plan de robustez ROB ejecutado el 2026-11-04 (16 de 18 tareas; quedan ROB-4.4, la comprobación nativa, y ROB-5.4, opcional, ambas de David; ver [plan](docs/plan/robustez-y-deuda.md) y ARCHIVES). Además, `devports doctor` (ADR-044) y el aviso de proyecto fuera del alcance ya existen; reinstalar con `tools/install.sh` para usarlos. Solo quedan las puertas humanas: G1 (3 días de uso real, E1–E7, revisión del portafolio), G2 y reiniciar el Mac una vez (M-15). |
-| **Bloqueante activo** | Ninguno |
-| **Decisión pendiente** | Nombre y licencia en la Fase 4. |
+🚧 v0.1 en pruebas: núcleo, CLI y app de barra construidos y verificados contra la máquina real (procesos, Docker Desktop, launchd). Las pruebas de PRUEBAS.md existen todas y una guarda las exige. Instalada en `~/Applications/DevPorts.app`. UXR-1 a UXR-6 y UXR-7.1 completos; UXR-7.2 cerrado ([informe](docs/audits/2026-10-18-uxr-7-2.md)). Tema claro/oscuro e idioma es/en implementados ([plan](docs/plan/tema-e-idioma.md), UXR-9.0 a 9.8 hechas y M-16 aprobada); UXR-10 (rediseño visual, ADR-042) implementado; UXR-11 (pulido del panel) hecho y comprobado en la app instalada. Plan de robustez ROB ejecutado el 2026-11-04 (16 de 18 tareas; ver [plan](docs/plan/robustez-y-deuda.md) y ARCHIVES). `devports doctor` (ADR-044) y el aviso de proyecto fuera del alcance ya existen; reinstalar con `tools/install.sh` para usarlos.
+
+## Próximo paso
+
+Solo quedan las puertas humanas: G1 (3 días de uso real, E1–E7, revisión del portafolio), G2 (5 días de uso diario) y reiniciar el Mac una vez (M-15). Quedan además las correcciones UXR restantes (TASKS.md).
+
+## Bloqueos
+
+- (ninguno)
+
+## Decisiones pendientes de David
+
+- M-17: comprobación nativa del rediseño visual (UXR-10).
+- ROB-4.4 (comprobación nativa) y ROB-5.4 (opcional).
+- Nombre y licencia, en la Fase 4.
+
+## Verificado y no verificado
+
+- Verificado (2026-11-04, ARCHIVES «ROB»): `tools/check.sh full` en verde y, en `ui/`, `typecheck`, `lint`, `format:check` y `pnpm test` (309 pruebas). Núcleo, CLI y app de barra contra la máquina real.
+- No verificado: G1 y G2 (uso real, humanas), M-15 (reinicio del Mac), M-17, ROB-4.4 y la comprobación del aviso con un servidor real fuera de las raíces. Tras instalar el kit (2026-11-19) solo se comprobó `doc-check`; no se corrieron las pruebas del proyecto.
+
+## Comandos para retomar
+
+```bash
+git branch --show-current
+git status --short
+python3 .dcl/dcl.py doc-check
+tools/check.sh full
+```
+
+---
 
 ## ⏳ Pendiente de escribir
 > Decisiones confirmadas en conversación que no llegaron a un artefacto formal.
