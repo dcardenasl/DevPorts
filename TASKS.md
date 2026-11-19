@@ -578,7 +578,7 @@ Reemplazo de la presentación del panel por «el panel de sistema» ([ADR-042](d
 
   **Dependencias:** UXR-10.1. **Leer código:** `ui/src/{Modal,AdoptSheet,ConsumersSheet,IgnoreSheets,ClassifySheet,SettingsSheet,PreferencesSection,dialogs}.tsx`. **Trabajo:** hoja con group y velo, acciones fijas, confirmaciones con relleno rojo solo en lo destructivo, formularios con el campo del sistema, aviso/vacío/cargando en texto gris. **Hecho cuando:** todas las hojas comparten componentes y se ven en ambos temas e idiomas. **Commits:** `refactor(ui): restyle the sheets and states with the system`.
 
-- [ ] **UXR-10.4 — Evidencia y cierre.** *(en curso: el registro, `UI-REFERENCIA.md` y las comprobaciones en navegador están hechos; faltan las capturas guardadas y M-17 nativo, a David)*
+- [ ] **UXR-10.4 — Evidencia y cierre.** *(en curso: hechos el registro, `UI-REFERENCIA.md`, las comprobaciones en navegador y las 52 capturas de `docs/audits/evidencia/uxr-10/` (2026-11-19, navegador con datos de ejemplo); falta solo M-17 nativo, a David. No se marca `[x]` hasta que David lo confirme)*
 
   **Dependencias:** UXR-10.2 y UXR-10.3. **Trabajo:** capturas claro/oscuro × es/en de las cinco vistas y las hojas en `docs/audits/evidencia/uxr-10/`; `UI-REFERENCIA.md` §6 con el sistema nuevo; registro en ARCHIVES, SNAPSHOT y CHANGELOG; comprobación nativa M-17 (a David). **Commits:** `docs: close uxr-10 with evidence`.
 

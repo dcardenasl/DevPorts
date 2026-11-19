@@ -199,6 +199,7 @@ Regla: el color significa estado y vive en **un solo canal** (el punto de la fil
 ---
 
 ## 8. Fuentes de las capturas
+- Capturas del sistema nuevo (UXR-10), claro/oscuro × es/en: `docs/audits/evidencia/uxr-10/` (ver su `LEEME.md`).
 - Videos y proyectos: `brag-output/v4-historia-completa/`, `v5-pestanas/`, `v6-proyectos/`. Cada carpeta tiene su `composition/index.html` con el marcado y los estilos exactos de las vistas.
 - Lienzo de diseño inicial (cinco tableros: Atención, Proyectos, Compartidos, Actividad y dirección visual con notificaciones): https://claude.ai/artifact/HimC1MiWC24QsxeYTC84Wz (privado).
 - Nombre definitivo pendiente (Faro, Portero o Muelle). "DevPorts" es de trabajo (ADR-020).

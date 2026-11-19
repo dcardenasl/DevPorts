@@ -1,9 +1,9 @@
 # DevPorts: Snapshot
-> Actualizado: 2026-11-19 · Estructura del contrato del kit (K2-D17); los hechos son los de la última sesión de trabajo, 2026-11-04 · Detalle completo: [ASSET.md](ASSET.md)
+> Actualizado: 2026-11-19 · Estructura del contrato del kit (K2-D17); los hechos son los de la última sesión de trabajo, 2026-11-19 (capturas de UXR-10.4) · Detalle completo: [ASSET.md](ASSET.md)
 
 ## Dónde quedé
 
-🚧 v0.1 en pruebas: núcleo, CLI y app de barra construidos y verificados contra la máquina real (procesos, Docker Desktop, launchd). Las pruebas de PRUEBAS.md existen todas y una guarda las exige. Instalada en `~/Applications/DevPorts.app`. UXR-1 a UXR-6 y UXR-7.1 completos; UXR-7.2 cerrado ([informe](docs/audits/2026-10-18-uxr-7-2.md)). Tema claro/oscuro e idioma es/en implementados ([plan](docs/plan/tema-e-idioma.md), UXR-9.0 a 9.8 hechas y M-16 aprobada); UXR-10 (rediseño visual, ADR-042) implementado; UXR-11 (pulido del panel) hecho y comprobado en la app instalada. Plan de robustez ROB ejecutado el 2026-11-04 (16 de 18 tareas; ver [plan](docs/plan/robustez-y-deuda.md) y ARCHIVES). `devports doctor` (ADR-044) y el aviso de proyecto fuera del alcance ya existen; reinstalar con `tools/install.sh` para usarlos.
+🚧 v0.1 en pruebas: núcleo, CLI y app de barra construidos y verificados contra la máquina real (procesos, Docker Desktop, launchd). Las pruebas de PRUEBAS.md existen todas y una guarda las exige. Instalada en `~/Applications/DevPorts.app`. UXR-1 a UXR-6 y UXR-7.1 completos; UXR-7.2 cerrado ([informe](docs/audits/2026-10-18-uxr-7-2.md)). Tema claro/oscuro e idioma es/en implementados ([plan](docs/plan/tema-e-idioma.md), UXR-9.0 a 9.8 hechas y M-16 aprobada); UXR-10 (rediseño visual, ADR-042) implementado y con 52 capturas guardadas en `docs/audits/evidencia/uxr-10/` (UXR-10.4 sigue abierta solo por M-17); UXR-11 (pulido del panel) hecho y comprobado en la app instalada. Plan de robustez ROB ejecutado el 2026-11-04 (16 de 18 tareas; ver [plan](docs/plan/robustez-y-deuda.md) y ARCHIVES). `devports doctor` (ADR-044) y el aviso de proyecto fuera del alcance ya existen; reinstalar con `tools/install.sh` para usarlos.
 
 ## Próximo paso
 
@@ -21,8 +21,9 @@ Solo quedan las puertas humanas: G1 (3 días de uso real, E1–E7, revisión del
 
 ## Verificado y no verificado
 
+- Verificado (2026-11-19): en `ui/`, `typecheck`, `lint`, `format:check` y `pnpm test` (310 pruebas en 26 archivos) en verde; 52 capturas del panel en navegador con datos de ejemplo (claro/oscuro × es/en), revisadas a ojo por muestreo, no una por una.
 - Verificado (2026-11-04, ARCHIVES «ROB»): `tools/check.sh full` en verde y, en `ui/`, `typecheck`, `lint`, `format:check` y `pnpm test` (309 pruebas). Núcleo, CLI y app de barra contra la máquina real.
-- No verificado: G1 y G2 (uso real, humanas), M-15 (reinicio del Mac), M-17, ROB-4.4 y la comprobación del aviso con un servidor real fuera de las raíces. Tras instalar el kit (2026-11-19) solo se comprobó `doc-check`; no se corrieron las pruebas del proyecto.
+- No verificado: G1 y G2 (uso real, humanas), M-15 (reinicio del Mac), M-17, ROB-4.4 y la comprobación del aviso con un servidor real fuera de las raíces. Las capturas son del navegador, no de la app nativa; `tools/check.sh` y Rust no se corrieron el 2026-11-19.
 
 ## Comandos para retomar
 
