@@ -73,3 +73,7 @@ CI: `dev-check` (ubuntu, ligero) en push a `dev`; `quality` (ubuntu + macOS, int
 
 ## Skills opcionales
 `/code-review` y `/security-review` antes de G1 y del PR de release (T1.8 siempre con revisión manual). `/auditoria-procesos` solo si David lo pide.
+
+## Presupuesto de GitHub Actions
+
+Aplica el protocolo de [`docs/protocols/protocolo-minutos-actions.md`](docs/protocols/protocolo-minutos-actions.md): registra el consumo mensual, conserva la reserva de publicación, dirige Dependabot rutinario a `dev` y, si faltan minutos, continúa localmente con trabajo aprobado de versiones siguientes. No publiques sin los gates completos ni amplíes una versión congelada.
