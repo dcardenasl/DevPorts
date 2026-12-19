@@ -16,7 +16,7 @@ la licencia y la publicación aún no están decididas.
 
 ## Demo
 
-![Demostración de DevPorts v7 con datos de ejemplo](docs/devports-demo-v7.gif)
+![Demostración de DevPorts v7 con datos de ejemplo](docs/devports-demo-v7-gifski.gif)
 
 *Extracto de una demostración editorial de octubre de 2026; la interfaz puede haber evolucionado.*
 
